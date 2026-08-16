@@ -9,11 +9,11 @@ import { APP_CONFIG } from "@/lib/constants";
 
 export function Header() {
   return (
-    <header className="border-b border-border bg-white dark:bg-zinc-950">
+    <header className="border-b border-border bg-card">
       <div className="flex items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         {/* Logo/App Name */}
         <div className="flex items-center gap-2">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
+          <div className="h-8 w-8 rounded-lg bg-linear-to-br from-blue-600 to-purple-600 flex items-center justify-center">
             <span className="text-white font-bold text-sm">AI</span>
           </div>
           <Link href="/" className="hidden sm:block">

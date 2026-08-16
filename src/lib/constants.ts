@@ -55,6 +55,10 @@ export const NAV_ITEMS = [
     icon: "sparkles",
   },
   {
+  label: "Health",
+  href: "/health",
+},
+  {
     label: "Settings",
     href: ROUTES.SETTINGS,
     icon: "settings",

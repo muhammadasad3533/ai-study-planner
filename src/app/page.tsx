@@ -9,11 +9,11 @@ import { ROUTES } from "@/lib/constants";
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-zinc-900 dark:to-zinc-800 px-4">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-linear-to-br from-blue-50 to-indigo-100 dark:from-zinc-900 dark:to-zinc-800 px-4">
       <div className="text-center max-w-2xl mx-auto">
         {/* Logo */}
         <div className="mb-8 flex justify-center">
-          <div className="h-20 w-20 rounded-2xl bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center shadow-lg">
+          <div className="h-20 w-20 rounded-2xl bg-linear-to-br from-blue-600 to-purple-600 flex items-center justify-center shadow-lg">
             <span className="text-white font-bold text-4xl">AI</span>
           </div>
         </div>

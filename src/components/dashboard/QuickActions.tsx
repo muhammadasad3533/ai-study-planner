@@ -8,16 +8,21 @@ import { ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 const linkBaseClasses =
-  "group flex items-center gap-4 rounded-xl border p-4 transition-all hover:shadow-md";
+  "group flex items-center gap-4 rounded-xl border p-4 transition-all hover:-translate-y-0.5 hover:shadow-md";
 
 export function QuickActions() {
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <div className="flex h-full flex-col gap-4">
+      <div className="mb-1">
+        <h2 className="text-sm font-semibold text-foreground">Quick Actions</h2>
+        <p className="text-xs text-muted">Jump into your most-used tools</p>
+      </div>
+
       <Link
         href={ROUTES.CREATE_PLAN}
         className={cn(
           linkBaseClasses,
-          "border-blue-200 bg-blue-50 hover:border-blue-300 dark:border-blue-900 dark:bg-blue-950/50 dark:hover:border-blue-800"
+          "flex-1 border-blue-200/80 bg-card hover:border-blue-300 dark:border-blue-900 dark:hover:border-blue-700"
         )}
       >
         <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-600/25">
@@ -36,14 +41,14 @@ export function QuickActions() {
             />
           </svg>
         </div>
-        <div>
+        <div className="min-w-0 flex-1">
           <p className="font-semibold text-foreground">Create Study Plan</p>
-          <p className="text-sm text-gray-500 dark:text-gray-400">
+          <p className="text-sm text-muted">
             Build a personalized plan with AI
           </p>
         </div>
         <svg
-          className="ml-auto h-5 w-5 text-gray-400 transition-transform group-hover:translate-x-1"
+          className="ml-auto h-5 w-5 shrink-0 text-muted transition-transform group-hover:translate-x-1"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
@@ -62,10 +67,10 @@ export function QuickActions() {
         href={ROUTES.AI_ASSISTANT}
         className={cn(
           linkBaseClasses,
-          "border-purple-200 bg-purple-50 hover:border-purple-300 dark:border-purple-900 dark:bg-purple-950/50 dark:hover:border-purple-800"
+          "flex-1 border-purple-200/80 bg-card hover:border-purple-300 dark:border-purple-900 dark:hover:border-purple-700"
         )}
       >
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-purple-600 to-blue-600 text-white shadow-lg shadow-purple-600/25">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-purple-600 to-indigo-600 text-white shadow-lg shadow-purple-600/25">
           <svg
             className="h-6 w-6"
             fill="none"
@@ -81,14 +86,12 @@ export function QuickActions() {
             />
           </svg>
         </div>
-        <div>
+        <div className="min-w-0 flex-1">
           <p className="font-semibold text-foreground">AI Assistant</p>
-          <p className="text-sm text-gray-500 dark:text-gray-400">
-            Get help with study questions
-          </p>
+          <p className="text-sm text-muted">Get help with study questions</p>
         </div>
         <svg
-          className="ml-auto h-5 w-5 text-gray-400 transition-transform group-hover:translate-x-1"
+          className="ml-auto h-5 w-5 shrink-0 text-muted transition-transform group-hover:translate-x-1"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"

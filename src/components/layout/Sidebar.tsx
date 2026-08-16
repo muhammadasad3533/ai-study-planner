@@ -9,11 +9,11 @@ import { NAV_ITEMS } from "@/lib/constants";
 
 export function Sidebar() {
   return (
-    <aside className="flex flex-col h-full bg-white dark:bg-zinc-950">
+    <aside className="flex h-full flex-col bg-card">
       {/* Logo Section */}
       <div className="p-6 border-b border-border">
         <div className="flex items-center gap-2">
-          <div className="h-10 w-10 rounded-lg bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
+          <div className="h-10 w-10 rounded-lg bg-linear-to-br from-blue-600 to-purple-600 flex items-center justify-center">
             <span className="text-white font-bold">AI</span>
           </div>
           <div>
@@ -33,7 +33,7 @@ export function Sidebar() {
                 className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-zinc-800 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
               >
                 <svg
-                  className="w-4 h-4 flex-shrink-0"
+                  className="w-4 h-4 shrink-0"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"

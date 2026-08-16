@@ -18,8 +18,9 @@ export function Card({
   return (
     <div
       className={cn(
-        "rounded-lg border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 p-6",
-        hoverable && "hover:shadow-lg transition-shadow cursor-pointer",
+        "rounded-xl border border-border bg-card p-6 shadow-sm",
+        hoverable &&
+          "cursor-pointer transition-all hover:-translate-y-0.5 hover:shadow-md",
         className
       )}
       {...props}
